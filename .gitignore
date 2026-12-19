@@ -1,0 +1,20 @@
+build/
+out/
+dist/
+*.pdb
+*.ilk
+*.obj
+*.log
+.vs/
+.vscode/
+.cache/
+__pycache__/
+*.pyc
+bench/results/*.json
+.winzero-local
+WinZero-PROMPT.md
+Сканирование и печать.md
+.vsconfig.user
+/settings.ini
+/history.csv
+/workflow-*/

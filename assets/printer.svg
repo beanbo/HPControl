@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="520" height="420" viewBox="0 0 520 420">
+  <!-- Compact laser MFP. The right edge is the common origin of the front and return panels. -->
+  <defs>
+    <linearGradient id="face" x2="0.9" y2="0.4">
+      <stop stop-color="#f9fafc"/><stop offset="1" stop-color="#e0e5ee"/>
+    </linearGradient>
+    <linearGradient id="side">
+      <stop stop-color="#c5cbd6"/><stop offset=".08" stop-color="#b3bbca"/><stop offset="1" stop-color="#939caf"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" x2=".35" y2="1">
+      <stop stop-color="#d5dbe6"/><stop offset="1" stop-color="#ffffff"/>
+    </linearGradient>
+    <linearGradient id="trim" x2="0" y2="1">
+      <stop stop-color="#2a3241"/><stop offset=".35" stop-color="#121723"/><stop offset="1" stop-color="#364052"/>
+    </linearGradient>
+    <linearGradient id="door" x2="0" y2="1">
+      <stop stop-color="#b3bbcb"/><stop offset=".07" stop-color="#d9dfe9"/><stop offset=".25" stop-color="#f8f9fb"/><stop offset="1" stop-color="#e5e9f1"/>
+    </linearGradient>
+    <linearGradient id="shelf" x2="0" y2="1">
+      <stop stop-color="#202632"/><stop offset="1" stop-color="#6e7685"/>
+    </linearGradient>
+    <linearGradient id="key" x2="0" y2="1">
+      <stop stop-color="#575f6d"/><stop offset="1" stop-color="#202632"/>
+    </linearGradient>
+    <radialGradient id="shadow">
+      <stop stop-color="#030617" stop-opacity=".85"/><stop offset="1" stop-color="#030617" stop-opacity="0"/>
+    </radialGradient>
+    <g id="vent"><path d="M0 0v38" stroke="#828c9d" stroke-width="2"/><path d="M2 0v38" stroke="#c6cdd6"/></g>
+    <g id="grill">
+      <use xlink:href="#vent"/><use xlink:href="#vent" x="5"/><use xlink:href="#vent" x="10"/><use xlink:href="#vent" x="15"/><use xlink:href="#vent" x="20"/>
+    </g>
+    <g id="button"><rect width="10" height="6" rx="2" fill="url(#key)"/><circle cx="5" cy="3" r="1" fill="#ddd"/></g>
+    <g id="keys"><use xlink:href="#button"/><use xlink:href="#button" x="13"/><use xlink:href="#button" x="26"/></g>
+  </defs>
+  <ellipse cx="260" cy="359" rx="259" ry="61" fill="url(#shadow)"/>
+  <path d="M40 339l322 33 112-44v10l-111 48-323-33z" fill="#242b37"/>
+  <!-- Main case and recessed side grip -->
+  <g transform="matrix(.68 -.265 0 1 360 150)">
+    <rect width="172" height="226" rx="7" fill="url(#side)"/>
+    <path d="M0 21h169m-166 97h165M25 25v199m132-194v180" stroke="#657185" stroke-width="1" opacity=".8" fill="none"/>
+    <rect x="61" y="146" width="76" height="17" rx="5" fill="#8993a5"/>
+    <rect x="63" y="149" width="72" height="14" rx="4" fill="url(#trim)"/>
+    <path d="M64 161h70" stroke="#a9b5c9" stroke-width="4"/>
+    <g transform="translate(40 43)"><use xlink:href="#grill"/><use xlink:href="#grill" x="25"/><use xlink:href="#grill" x="50"/><use xlink:href="#grill" x="75"/></g>
+    <rect x="35" y="99" width="104" height="5" rx="2" fill="#636e81"/>
+    <path d="M34 105h104M3 121h160" stroke="#dbe0e9"/>
+  </g>
+  <g transform="matrix(1 .1 0 1 34 117)">
+    <rect width="328" height="227" rx="6" fill="url(#face)"/>
+    <rect x="2" y="12" width="322" height="209" rx="5" fill="#8f98a6"/>
+    <path d="M3 11h321v61H3z" fill="url(#trim)"/>
+    <path d="M27 29h277l-27 34H18z" fill="#111622"/>
+    <path d="M54 45h231l-40 23H22z" fill="url(#shelf)"/>
+    <path d="M254 64l34-29h20l-29 30z" fill="#4a5260"/>
+    <path d="M9 33v35h282q12 0 12-10V29" fill="none" stroke="#505967" stroke-width="4"/>
+    <path d="M6 69h288q11 0 12-11l1-29h16v137H4V71z" fill="url(#door)"/>
+    <path d="M8 70h286q10 0 11-7" fill="none" stroke="white" opacity=".6" stroke-width="2"/>
+    <path d="M106 70h101l-8 7h-90z" fill="#535e6c"/>
+    <path d="M115 73h79" stroke="#979fac" stroke-width="2"/>
+    <path d="M3 168h321v51H3z" fill="url(#face)"/>
+    <path d="M5 171h317v44H5" fill="url(#door)"/>
+    <path d="M112 170h104l-6 7h-91z" fill="#7f899a"/>
+    <rect x="292" y="188" width="17" height="5" rx="1" fill="#5b6678"/>
+    <path d="M295 190h6" stroke="#78baf6" stroke-width="2"/>
+    <circle cx="163" cy="116" r="19.5" fill="#fafcff"/>
+    <circle cx="163" cy="116" r="18" fill="#333d4b"/>
+    <path d="M157 100l-10 23h5l5-12h3l-5 12h5l5-12q1.6-4-3-4h-3l3-7zm11 7l-11 25h5l4-9h5q3 0 4-3l4-10q1-3-3-3zm3 4h3l-4 9h-3z" fill="#f3f5f9"/>
+    <g transform="translate(270 140)">
+      <rect width="39" height="16" rx="2" fill="#d2d7e1"/>
+      <path d="M4 5h31M4 9h24" stroke="#7b869a" stroke-width="1.5"/>
+      <path d="M5 13h5" stroke="#2cacfc" stroke-width="2"/><path d="M11 13h5" stroke="#f05a9b" stroke-width="2"/><path d="M17 13h5" stroke="#f5c119" stroke-width="2"/>
+    </g>
+  </g>
+  <!-- Glass bed and sloping control panel -->
+  <path d="M27 91L148 45l337 32-119 48z" fill="url(#top)"/>
+  <path d="M366 124l119-47v30l-119 49z" fill="url(#side)"/>
+  <path d="M368 135l117-47" stroke="#616c7a" stroke-width="3"/>
+  <path d="M27 91l339 33v33L27 124z" fill="url(#face)"/>
+  <path d="M28 103l337 33" stroke="#616c7a" stroke-width="3"/>
+  <path d="M42 77l111-42 327 31v12l-113 45L42 91z" fill="#b5bdcc"/>
+  <path d="M42 77l111-42 327 31-114 45z" fill="url(#top)"/>
+  <path d="M42 77l324 34v12L42 91z" fill="#f5f7fb"/>
+  <path d="M42 111l277 27-17 36-283-30v-6z" fill="#8891a2"/>
+  <g transform="matrix(1 .1 -.61 .83 43 108)">
+    <rect width="278" height="38" rx="5" fill="url(#face)" stroke="#fff" stroke-width="2"/>
+    <rect x="11" y="8" width="14" height="17" rx="4" fill="#343d4a"/>
+    <circle cx="18" cy="16" r="4" fill="none" stroke="#54dff7" stroke-width="2"/>
+    <use xlink:href="#keys" x="33" y="7"/><use xlink:href="#keys" x="33" y="16"/><use xlink:href="#keys" x="33" y="25"/>
+    <rect x="76" y="4" width="73" height="29" rx="3" fill="#161c27"/>
+    <rect x="81" y="9" width="63" height="19" rx="1" fill="#9ccad6"/>
+    <path d="M87 15h25m-25 6h46" stroke="#466473" stroke-width="2"/>
+    <circle cx="168" cy="18" r="14" fill="url(#key)"/><circle cx="168" cy="18" r="7" fill="#8994a2"/>
+    <use xlink:href="#keys" x="189" y="6"/><use xlink:href="#keys" x="189" y="15"/><use xlink:href="#keys" x="189" y="24"/>
+    <circle cx="238" cy="18" r="7" fill="#df6752"/><circle cx="258" cy="18" r="10" fill="#28a7c7"/>
+  </g>
+  <!-- Automatic document feeder -->
+  <path d="M60 68l94-37 287 28-95 39z" fill="url(#shelf)"/>
+  <path d="M61 49l94-37 110 11-94 37z" fill="url(#top)"/>
+  <path d="M171 59l94-36v30l-94 37z" fill="#878fa0"/>
+  <path d="M61 49q0-5 10-4l97 10q8 1 9 10l5 26-119-12z" fill="url(#face)"/>
+  <path d="M181 83l88-34 154 15-90 35z" fill="#29313d"/>
+  <path d="M163 56l91-34 199 17q9 1 2 5l-93 38-185-18z" fill="#9ea7b8"/>
+  <path d="M162 54l91-34 198 16q9 1 2 5l-93 38-185-18z" fill="url(#top)"/>
+  <path d="M178 57l91-35 22 2-92 35z" fill="#a0a9b6"/>
+  <path d="M204 49l42-16 20 2-42 16z" fill="#505b6d"/>
+  <path d="M216 48l19-7" stroke="#c5ccd6" stroke-width="3"/>
+  <path d="M191 60l16-6v10l-15 5zM254 34l13-5V18l-13 5z" fill="#656f80"/>
+  <path d="M62 50l92-37q8-3 19-2l76 8-91 35-96-4z" fill="url(#top)"/>
+  <path d="M59 49q1-6 10-6l75 7q18 1 22 8l13 32L59 79z" fill="url(#face)"/>
+  <path d="M150 52l95-35q9-2 17 2l-94 38-5 17z" fill="#cfd6e0"/>
+  <path d="M146 58l21 3 6 22-24-2z" fill="#e1e6ee"/>
+</svg>
